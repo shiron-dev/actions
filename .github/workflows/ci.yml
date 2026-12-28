@@ -38,7 +38,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7
-      - uses: reviewdog/action-yamllint@020fba38ce9fed550c704d933aeeb7d6360f7d47 # v1.26.0
+      - uses: reviewdog/action-yamllint@884438037f62a3a1f821cb725a50a08e1e1af9b0 # v1.26.4
         with:
           level: warning
           yamllint_flags: "-c .yamllint ."
